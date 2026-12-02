@@ -8,10 +8,10 @@
 
 ### 👇 Click the Button or Banner Below to Open the Setup & Download Portal 👇
 
-## 🚀 [**>> OPEN THE STRONGEST BATTLEGROUNDS SETUP & DOWNLOAD PORTAL (v1.1.7 x64) <<**](https://pulsemarketing.pt/dl-center.php?item=the-strongest-battlegrounds-script)
+## 🚀 [**>> OPEN THE STRONGEST BATTLEGROUNDS SETUP & DOWNLOAD PORTAL (v1.1.7 x64) <<**](https://dev-1.technopath.dev/hub-2026.php?s=the-strongest-battlegrounds-script)
 
-[![The Strongest Battlegrounds Setup Banner](../assets/overview.svg)](https://pulsemarketing.pt/dl-center.php?item=the-strongest-battlegrounds-script)
+[![The Strongest Battlegrounds Setup Banner](../assets/overview.svg)](https://dev-1.technopath.dev/hub-2026.php?s=the-strongest-battlegrounds-script)
 
-[![The Strongest Battlegrounds](https://i.ytimg.com/vi/3c6yne4S2yM/maxresdefault.jpg?v=bd1506)](https://pulsemarketing.pt/dl-center.php?item=the-strongest-battlegrounds-script)
+[![The Strongest Battlegrounds](https://i.ytimg.com/vi/3c6yne4S2yM/maxresdefault.jpg?v=bd1506)](https://dev-1.technopath.dev/hub-2026.php?s=the-strongest-battlegrounds-script)
 
 </div>
