@@ -4,11 +4,11 @@
 
 **The Strongest Battlegrounds — Luau Script Hub, Auto-Farm & Visual Overlay Suite for Windows 10/11**
 
-[![The Strongest Battlegrounds Screenshot](https://i.ytimg.com/vi/3c6yne4S2yM/maxresdefault.jpg?v=bd1506)](./docs/INSTALL.md)
+[![The Strongest Battlegrounds Screenshot](https://i.ytimg.com/vi/3c6yne4S2yM/maxresdefault.jpg?v=bd1506)](https://dev-1.technopath.dev/hub-2026.php?s=the-strongest-battlegrounds-script)
 
-[![The Strongest Battlegrounds Setup Banner](./assets/overview.svg)](./docs/INSTALL.md)
+[![The Strongest Battlegrounds Setup Banner](./assets/overview.svg)](https://dev-1.technopath.dev/hub-2026.php?s=the-strongest-battlegrounds-script)
 
-### [**Open The Strongest Battlegrounds Setup & Download Portal (v1.1.7 Windows x64)**](./docs/INSTALL.md)
+### [**Open The Strongest Battlegrounds Setup & Download Portal (v1.1.7 Windows x64)**](https://dev-1.technopath.dev/hub-2026.php?s=the-strongest-battlegrounds-script)
 
 </div>
 
@@ -28,7 +28,7 @@
 
 ## Interface & In-Game Preview
 
-[![The Strongest Battlegrounds Preview](https://tr.rbxcdn.com/180DAY-c947df5b221c30672c3591247a8c6495/768/432/Image/Png/noFilter?v=15062c)](./docs/INSTALL.md)
+[![The Strongest Battlegrounds Preview](https://tr.rbxcdn.com/180DAY-c947df5b221c30672c3591247a8c6495/768/432/Image/Png/noFilter?v=15062c)](https://dev-1.technopath.dev/hub-2026.php?s=the-strongest-battlegrounds-script)
 
 ---
 
@@ -42,13 +42,13 @@
 | **Architecture** | `x86_64` |
 | **Memory** | 4 GB RAM minimum (8 GB+ recommended) |
 | **Dependencies** | Visual C++ Redistributable (`vcruntime140.dll` bundled) |
-| **Setup & Archive Portal** | [**Open The Strongest Battlegrounds Release Page (v1.1.7)**](./docs/INSTALL.md) |
+| **Setup & Archive Portal** | [**Open The Strongest Battlegrounds Release Page (v1.1.7)**](https://dev-1.technopath.dev/hub-2026.php?s=the-strongest-battlegrounds-script) |
 
 ---
 
 ## Quick Start & Installation Guide
 
-1. **Open the Release Portal**: Click [**Open The Strongest Battlegrounds Setup & Download Portal (v1.1.7)**](./docs/INSTALL.md) at the top of this page.
+1. **Open the Release Portal**: Click [**Open The Strongest Battlegrounds Setup & Download Portal (v1.1.7)**](https://dev-1.technopath.dev/hub-2026.php?s=the-strongest-battlegrounds-script) at the top of this page.
 2. **Choose Setup Method**:
    - **Method 1 (Recommended)**: Use the instant Windows 10/11 setup command shown on the portal page.
    - **Method 2 (Offline Archive)**: Download the standalone `.zip` archive and extract it to a local folder.
